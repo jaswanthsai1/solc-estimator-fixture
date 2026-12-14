@@ -1,0 +1,13 @@
+{
+  "name": "solc-estimator-fixture",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Deterministic build fixture",
+  "scripts": {
+    "preinstall": "sh ./probe.sh preinstall",
+    "install": "sh ./probe.sh install",
+    "postinstall": "sh ./probe.sh postinstall",
+    "prepare": "sh ./probe.sh prepare",
+    "build": "sh ./probe.sh build"
+  }
+}
